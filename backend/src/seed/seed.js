@@ -10,6 +10,10 @@ import Deal from '../models/Deal.js';
 import Activity from '../models/Activity.js';
 import Expense from '../models/Expense.js';
 import { calculateLeadScore } from '../ai/aiService.js';
+import dns from 'node:dns';
+
+// Use Google's DNS servers for MongoDB Atlas SRV resolution
+dns.setServers(['8.8.8.8', '8.8.4.4']);
 
 // ── Data pools ──────────────────────────────────────────────────────
 const industries = ['technology','finance','healthcare','retail','manufacturing','education','real_estate'];
