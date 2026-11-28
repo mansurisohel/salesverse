@@ -1,0 +1,42 @@
+<svg width="120" height="120" viewBox="12 12 96 96" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- orbit rings -->
+  <ellipse cx="60" cy="60" rx="44" ry="44" fill="none" stroke="url(#ringGrad)" stroke-width="3.5" opacity="0.9"/>
+  <ellipse cx="60" cy="60" rx="44" ry="20" fill="none" stroke="url(#ringGrad)" stroke-width="3.5" opacity="0.55" transform="rotate(35 60 60)"/>
+  <ellipse cx="60" cy="60" rx="44" ry="20" fill="none" stroke="url(#ringGrad)" stroke-width="3.5" opacity="0.55" transform="rotate(-35 60 60)"/>
+
+  <!-- orbit nodes -->
+  <circle cx="94" cy="46" r="3.4" fill="#2DD4BF"/>
+  <circle cx="30" cy="38" r="3" fill="#60A5FA"/>
+  <circle cx="26" cy="52" r="2.4" fill="#60A5FA"/>
+
+  <!-- rocket / ascent mark -->
+  <path d="M60 20
+           C67 32 71 44 71 56
+           C71 66 66 74 60 80
+           C54 74 49 66 49 56
+           C49 44 53 32 60 20 Z"
+        fill="url(#markGrad)"/>
+  <path d="M60 20 C64.5 30 67 41 67 50 L60 56 Z" fill="#ffffff" opacity="0.18"/>
+
+  <!-- upward arrow through the core -->
+  <path d="M60 30 L69 44 L63 44 L63 58 L57 58 L57 44 L51 44 Z" fill="#ffffff" opacity="0.92"/>
+
+  <!-- fins -->
+  <path d="M49 58 L36 70 L49 70 Z" fill="url(#markGrad)"/>
+  <path d="M71 58 L84 70 L71 70 Z" fill="url(#markGrad)"/>
+
+  <!-- base flame -->
+  <path d="M60 80 C64 84 66 90 60 96 C54 90 56 84 60 80 Z" fill="url(#markGrad)"/>
+</svg>
